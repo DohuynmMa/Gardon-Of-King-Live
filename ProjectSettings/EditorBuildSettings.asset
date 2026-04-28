@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: 7d215e2d88139034dbe95c8e83caf639
+  - enabled: 1
+    path: Assets/Scenes/GameMenu.unity
+    guid: b1424a0849e64c24dafd62ab998a34d5
+  - enabled: 0
+    path: Assets/BiliOpenLive/Scenes/LiveTest.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Game_Infinite.unity
+    guid: 81b54e44733e0484b9fdd489137cae76
+  - enabled: 0
+    path: Assets/Scenes/Game_MultiPlayer.unity
+    guid: f4ee970527f7cea49b8eb4a9b79b1b6a
+  m_configObjects: {}
